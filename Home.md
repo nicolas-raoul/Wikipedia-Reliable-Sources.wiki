@@ -57,6 +57,7 @@ por*fia infantil site oficial
 Total Web queries:	32,992  
 Total Image queries:	1,034
 
+```
 Query
 Count
 "data center"
@@ -97,3 +98,4 @@ umass amherst
 10
 temujin kensu
 10
+```
